@@ -90,7 +90,7 @@ export function ResultCard({ result }: { result: AnalysisResult }) {
       default:
         return {
           text: "Low Risk",
-          label: "JOKES",
+          label: "CASUAL",
           icon: <ShieldCheck className="w-5 h-5 text-emerald-500" />,
           colorHex: "#10b981", // emerald-500
           tagBg: "bg-emerald-500/10",
